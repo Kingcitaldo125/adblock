@@ -8,45 +8,18 @@ const wrapper_ads = document.getElementsByClassName("wrapper");
 const pagebottomads = document.getElementsByClassName("page-bottom-ad");
 const serpsidemads = document.getElementsByClassName("serp-filters-ads");
 const primisslateads = document.getElementsByClassName("primisslate");
+const adthriveads = document.getElementsByClassName("adthrive-ad");
+const adthrivestickyads = document.getElementsByClassName("adthrive-sticky-outstream");
 
-for (let i = 0; i < sidebar_ads.length; ++i) {
-    sidebar_ads[i].remove();
-}
+let adslist = [sidebar_ads, sidebar_sticky_ads, footer_ads, sponsor_ads, passage_bottom_ads, popup_ads, wrapper_ads, pagebottomads, serpsidemads, primisslateads, adthriveads, adthrivestickyads];
 
-for (let i = 0; i < sidebar_sticky_ads.length; ++i) {
-    sidebar_sticky_ads[i].remove();
-}
-
-for (let i = 0; i < footer_ads.length; ++i) {
-    footer_ads[i].remove();
-}
-
-for (let i = 0; i < sponsor_ads.length; ++i) {
-    sponsor_ads[i].remove();
-}
-
-for (let i = 0; i < passage_bottom_ads.length; ++i) {
-    passage_bottom_ads[i].remove();
-}
-
-for (let i = 0; i < popup_ads.length; ++i) {
-    popup_ads[i].remove();
-}
-
-for (let i = wrapper_ads.length - 1; i >=0; --i) {
-    wrapper_ads[i].remove();
-}
-
-for (let i = 0; i < pagebottomads.length; ++i) {
-    pagebottomads[i].remove();
-}
-
-for (let i = 0; i < serpsidemads.length; ++i) {
-    serpsidemads[i].remove();
-}
-
-for (let i = 0; i < primisslateads.length; ++i) {
-    primisslateads[i].remove();
+for (let idx = 0; idx < adslist.length; ++idx)
+{
+    var itm = adslist[idx];
+    for (let i = 0; i < itm.length; ++i)
+    {
+        itm[i].remove();
+    }
 }
 
 console.log("Removed Ads");
